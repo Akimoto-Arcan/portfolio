@@ -7,7 +7,7 @@ backend, mobile, and infrastructure projects.
 
 - **GitHub:** https://github.com/Akimoto-Arcan
 - **LinkedIn:** https://linkedin.com/in/chris-carpenter-dev
-- **Live product:** https://carschat.cc (Arcan)
+- **Live product:** https://arcan-cars.com (Arcan)
 - **Core stack:** PHP · TypeScript/Next.js · Python/FastAPI · MySQL/MariaDB · Kotlin · Docker
 - **Breadth:** 15 repositories · ~300 commits · 10 languages in production code
 
@@ -20,7 +20,7 @@ backend, mobile, and infrastructure projects.
   attendance, analytics, real-time chat, and native mobile apps. ~3.5M lines of PHP plus a
   modern JS/CSS front end, deployed on a self-hosted LAMP stack with staging/production
   environments and a documented phased-migration and build system.
-- **Designed and shipped Arcan (carschat.cc), an AI automotive-repair assistant**, to public
+- **Designed and shipped Arcan (arcan-cars.com), an AI automotive-repair assistant**, to public
   users: Next.js 16 + TypeScript front end, a Python/FastAPI RAG knowledge service over
   ChromaDB, local-LLM inference via Ollama with a 40+ model cloud fallback router, Stripe
   token-metered billing, and HTTPS delivery through a Cloudflare Tunnel. 76 commits.
@@ -68,7 +68,7 @@ repositories representing its development lifecycle — `fms-development` (37 co
 
 ## Featured public projects
 
-### Arcan — AI Automotive Repair Assistant  · `TypeScript` · 76 commits · [carschat.cc](https://carschat.cc)
+### Arcan — AI Automotive Repair Assistant  · `TypeScript` · 76 commits · [arcan-cars.com](https://arcan-cars.com)
 An AI "mechanic that actually knows cars" — vehicle-specific diagnostics with wire colors, pin
 numbers, torque specs, and step-by-step procedures, not generic chatbot answers.
 - AI chat scoped to 500+ vehicle models across 40+ makes (1980–2026)
